@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/icons8-code-20.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Personal Portfolio</title>
+</head>
+<body>
+    
+    <!-- navbar code start -->
+       
+<nav class="bg-black fixed w-full z-20 top-0 start-0">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between border-b border-[#CC5CD8] mx-auto p-4">
+    <a href="#" class="flex items-center h-12 space-x-3 ml-5 rtl:space-x-reverse">
+        <img src="./images/logo.png" class="h-11 portfolio-logo" alt="Logo"/>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="white" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 mr-20 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="#home" class="block py-2 px-3 text-white hover:text-[#CC5CD8] bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0 nav" aria-current="page">Home</a>
+        </li>
+        <li>
+          <a href="#about" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">About</a>
+        </li>
+        <li>
+          <a href="#skills" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Skills</a>
+        </li>
+        <li>
+          <a href="#education" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Education</a>
+        </li>
+        <li>
+          <a href="#project" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Projects</a>
+        </li>
+        <li>
+          <a href="#contact" class="block py-2 px-3 text-white rounded md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent contact-btn">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- navbar code end -->
+
+<!-- hero section code start -->
+    <section class="text-gray-600 body-font">
+  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center" id="home">
+    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-white">Hello, <span class="text-[#CC5CD8]">I'm</span>
+        <br class="hidden lg:inline-block"><span class="text-[#CC5CD8] myname">Jaweria Jamil</span> <br>
+        <span class="text-[27px]">Frontend Developer</span>
+      </h1>
+      <p class="mb-8 leading-relaxed text-gray-400">I create responsive and user-friendly web interfaces with modern frontend technologies. Passionate about clean design, smooth user interface, and building interactive websites.</p>
+      <div class="flex justify-center">
+        <button class="inline-flex text-white bg-[#CC5CD8] border-0 py-2 px-5 focus:outline-none hover:bg-[#DC5CD9] rounded text-lg hero-btn1"><a href="./images/my resume.pdf" download="My Resume">Download CV</a></button>
+        <button class="ml-4 inline-flex text-gray-700 bg-gray-100 border-0 py-2 px-5 focus:outline-none hover:bg-gray-200 rounded text-lg hero-btn2"><a href="https://github.com/Jaweria-sheikh" target="_blank">View Github</a></button>
+      </div>
+    </div>
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 pic-section">
+      <img class="object-cover object-center rounded pic" alt="Jaweriajamil" src="./images/jaweria.png">
+    </div>
+  </div>
+</section>
+<!-- hero section code end -->
+
+<!-- about section -->
+   <section class="text-gray-600 body-font">
+  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center" id="about">
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0 me">
+      <img class="object-cover object-center about-pic" alt="hero" src="./images/jav.png">
+    </div>
+    <div class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center">
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-[#CC5CD8] heading">About Me</h1>
+       <hr style="width: 200px; color: #CC5CD8; margin-bottom: 5px;">
+      <h1 class="title-font sm:text-4xl text-3xl mt-8 font-medium text-white">I,m Jaweria Jamil <br>
+        <!-- <br class="hidden lg:inline-block"> -->
+        <span class="about-text">Frontend Developer |</span>
+        <span class="about-text">Student at SMIT |</span>
+        <span class="about-text">UI builder</span>
+      </h1>
+      <p class="mt-2 leading-relaxed text-gray-300">Karachi Division, Sindh, Pakistan</p>
+      <p class="mt-2 leading-relaxed text-[#CC5CD8]"><a href="mailto:jaweriajamil357@gmail.com">📧Jaweriajamil357@gmail.com</p></a>
+      <p class="mt-2 leading-relaxed flex flex-wrap text-gray-400">Motivated Pre-Medical student with an interest in both science and technology. Currently learning web and app development with skills in HTML, CSS, and JavaScript. Passionate about creating user
+      friendly websites and eager to learn new skills and gain experience.</p>
+      <div class="flex justify-center">
+        <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg about-btn"><a href="#project">View Projects</a></button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- about section -->
+
+<!-- skill section -->
+    <section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto" id="skills">
+     <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">My Skills</h1>
+       <hr style="width: 180px; color: #CC5CD8; margin-top: 8px;">
+      <p class="lg:w-1/2 w-full leading-relaxed mt-4 text-gray-500">Technologies I use to craft modern web experiences.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="p-4 md:w-1/2 w-full">
+        <div class="h-full bg-gray-900 p-8 rounded box">
+          <a class="inline-flex items-center">
+            <img alt="testimonial" src="./images/icons8-code-20.png" class="w-6 h-6 rounded-full bg-gray-200 flex-shrink-0 object-cover object-center">
+            
+            <span class="flex-grow flex flex-col pl-4">
+              <span class="title-font text-[17px] font-medium text-white">Web Technologies:</span>
+            </span>
+          </a>
+          
+<div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body mt-6">HTML</span>
+  <span class="text-sm font-medium text-gray-400 text-body mt-6">95%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full html" style="width: 95%"></div>
+</div>
+<br><br>
+
+<div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">CSS</span>
+  <span class="text-sm font-medium text-gray-400 text-body">93%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full css" style="width: 93%"></div>
+</div>
+<br><br>
+
+<div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">JavaScript</span>
+  <span class="text-sm font-medium text-gray-400 text-body">70%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full javascript" style="width: 70%"></div>
+</div>
+         
+        </div>
+      </div>
+      <div class="p-4 md:w-1/2 w-full">
+        <div class="h-full bg-gray-900 p-8 rounded box">
+          <a class="inline-flex items-center">
+            <img alt="testimonial" src="./images/icons8-tools-20.png" class="w-6 h-6 rounded-full bg-gray-200 flex-shrink-0 object-cover object-center">
+            <span class="flex-grow flex flex-col pl-4">
+              <span class="title-font font-medium text-[17px] text-white">Frameworks & Tools:</span>
+            </span>
+          </a>
+         <div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body mt-6">Tailwindcss</span>
+  <span class="text-sm font-medium text-gray-400 text-body mt-6">90%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full html tailwind" style="width: 90%"></div>
+</div>
+<br><br>
+
+ <div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">Github/Git</span>
+  <span class="text-sm font-medium text-gray-400 text-body">75%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full html git" style="width: 75%"></div>
+</div>
+<br><br>
+
+ <div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">Canva Design</span>
+  <span class="text-sm font-medium text-gray-400 text-body">80%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full html canva" style="width: 80%"></div>
+</div>
+         
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- skill section -->
+
+<!-- education section -->
+    <section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto flex flex-wrap" id="education">
+    <div class="flex flex-wrap w-full mb-10 flex-col items-center text-center">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-3 text-[#CC5CD8] heading">My Education</h1>
+       <hr style="width: 180px; color: #CC5CD8; margin-top: 8px;">
+    </div>
+    <div class="flex relative pt-10 pb-20 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-[#CC5CD8] pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-6 h-6 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-[#CC5CD8] text-white relative z-10 title-font font-medium text-sm"></div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0 p-5 education-text">
+          <h2 class="font-medium title-font text-[#CC5CD8] mb-1 text-xl">🎓 Matriculation (Science)</h2>
+          <p class="leading-relaxed text-[#CC5CD8]">Completed in 2024</p>
+          <p class="leading-relaxed mt-2 text-gray-400">Completed secondary education with Science subjects. <br>
+           Participated in academic and technical activities.</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex relative pb-20 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-[#CC5CD8] pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-6 h-6 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-[#CC5CD8] text-white relative z-10 title-font font-medium text-sm"></div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-grow sm:pl-6 mt-6 p-5 sm:mt-0 education-text">
+          <h2 class="font-medium title-font text-[#CC5CD8] mb-1 text-xl">🎓 Intermediate (Pre-Medical)</h2>
+           <p class="leading-relaxed text-[#CC5CD8]">2024 – 2026</p>
+          <p class="leading-relaxed mt-2 text-gray-400">Focused on Biology, Physics, and Chemistry. <br>
+          Developing strong analytical and problem-solving skills.</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex relative pb-20 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-[#CC5CD8] pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-6 h-6 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-[#CC5CD8] text-white relative z-10 title-font font-medium text-sm"></div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0 p-5 education-text">
+          <h2 class="font-medium title-font text-[#CC5CD8] mb-1 text-xl">💻 Modern Web & App Development</h2>
+          <p class="leading-relaxed text-[#CC5CD8]">Saylani Mass IT Training Program (SMIT). <br>2025 – Present</p>
+          <p class="leading-relaxed mt-2 text-gray-400">Currently Learning HTML, CSS, and JavaScript. <br>
+          Building responsive websites and modern web applications.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- education section -->
+ 
+ <!-- project section -->
+  
+   <section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 -mt-8 mx-auto" id="project">
+       <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">My projects</h1>
+      <hr style="width: 190px; color: #CC5CD8; margin-top: 8px;">
+      <p class="lg:w-1/2 w-full leading-relaxed mt-4 text-gray-500">Converted innovative ideas into real-world projects.</p>
+      </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="p-4 md:w-1/3">
+        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/one.PNG" alt="icecream">
+          <div class="p-6">
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">ICE CREAM WEBSITE</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">An ice cream website showcasing delicious flavors with a smooth, user-friendly interface.</p>
+            <div class="flex items-center flex-wrap ">
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://creamybliss.netlify.app/" target="_blank">View Projects</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3">
+        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/two.PNG" alt="icecream">
+          <div class="p-6">
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">CAR WEBSITE</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A car website featuring responsive layouts, and interactive vehicle showcases.</p>
+            <div class="flex items-center flex-wrap ">
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://drive-novaa.netlify.app/" target="_blank">View Projects</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3">
+        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/three.PNG" alt="icecream">
+          <div class="p-6">
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">MS WORD</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A mini MS Word clone with text editing, formatting tools, and a clean user-friendly interface.</p>
+            <div class="flex items-center flex-wrap ">
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://mswordpro.netlify.app/" target="_blank">View Projects</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   <br><br><br>
+    <div class="flex flex-wrap -m-4">
+      <div class="p-4 md:w-1/3">
+        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/four.PNG" alt="icecream">
+          <div class="p-6">
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">QR code Generator</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A QR code generator that quickly creates customizable QR codes with a simple and responsive design.</p>
+            <div class="flex items-center flex-wrap ">
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/QR-code-generator/" target="_blank">View Projects</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3">
+        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/five.PNG" alt="icecream">
+          <div class="p-6">
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Counter app</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A counter app with increment, decrement, and reset functionality in a clean user interface.</p>
+            <div class="flex items-center flex-wrap ">
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/Counter-app-/" target="_blank">View Projects</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3">
+        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/seven.PNG" alt="icecream">
+          <div class="p-6">
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Number Guessing game</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A fun number guessing game with random number generation, hints, and a simple interactive interface.</p>
+            <div class="flex items-center flex-wrap ">
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/Number-Guessing-Game/" target="_blank">View Projects</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- project section -->
+
+ <!-- contact section -->
+     <section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto flex flex-wrap items-center" id="contact">
+     <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">Get in Touch</h1>
+      <hr style="width: 190px; color: #CC5CD8; margin-top: 8px;">
+      </div>
+    <div class="lg:w-3/5 md:w-1/2 md:pr-16 lg:pr-0 pr-0 connect">
+      <p class="leading-relaxed -mt-8 text-gray-400">Whether you have a question, or a project idea feel free
+         to drop a message!</p>
+       <a class="inline-flex items-center mt-7 email">
+          <img alt="blog" src="./images/icons8-email-20.png" class="w-10 h-10 p-2 bg-gray-600 ml-5 rounded-full flex-shrink-0 object-cover object-center">
+          <span class="flex-grow flex flex-wrap flex-col pl-4">
+            <span class="title-font font-medium text-[#CC5CD8]">Email</span>
+            <span class="text-gray-300 text-1xl tracking-widest mt-0.5">jaweriajamil357@gmail.com</span>
+          </span>
+        </a>
+        <a class="inline-flex items-center mt-8 email">
+          <img alt="blog" src="./images/icons8-location-20.png" class="w-10 h-10 p-2 bg-gray-600 ml-5 rounded-full flex-shrink-0 object-cover object-center email-logo">
+          <span class="flex-grow flex flex-col pl-4">
+            <span class="title-font font-medium text-[#CC5CD8]">Location</span>
+            <span class="text-gray-300 text-1xl tracking-widest mt-0.5">Karachi Division, Sindh, Pakistan</span>
+          </span>
+        </a>
+       <br><br><br>
+      <div class="inline-flex sm:ml-auto sm:mt-0 mt-3 justify-center gap-2 sm:justify-start icons">
+      <a href="https://github.com/Jaweria-sheikh" target="_blank" class="text-gray-500 bg-gray-500 rounded-full logo">
+        <img src="./images/icons8-github-30.png" alt="">
+      </a>
+      <a href="https://www.linkedin.com/in/jaweria-jamil-12257a3a1/" target="_blank" class="ml-3 text-gray-500 bg-gray-500 rounded-full logo">
+        <img src="./images/icons8-linkedin-30.png" alt="">
+      </a>
+      <a href="mailto:jaweriajamil357@gmail.com" class="ml-3 text-gray-500 bg-gray-500 w-12 h-12 rounded-full logo">
+        <img src="./images/icons8-gmail-24.png" class="ml-1 mt-1" alt="">
+      </a>
+    </div>
+
+    </div>
+   
+    <div class="lg:w-2/6 md:w-1/2 bg-gray-800 rounded-lg p-5 flex flex-col md:ml-auto w-full mt-10 md:mt-0 form">
+      <div class="relative mb-4">
+        <label for="full-name" class="leading-7 text-sm text-[#CC5CD8]">Full Name</label>
+        <input type="text" id="full-name" name="full-name" class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+      </div>
+      <div class="relative mb-4">
+        <label for="email" class="leading-7 text-sm text-[#CC5CD8]">Email</label>
+        <input type="email" id="email" name="email" class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+      </div>
+      <div class="relative mb-4">
+        <label for="textarea" class="leading-7 text-sm text-[#CC5CD8]">Message</label>
+        <input type="textarea" id="email" name="email" class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-4 px-5 leading-8 transition-colors duration-200 ease-in-out">
+      </div>
+      <button class="text-white bg-purple-500 border-0 py-2 px-8 focus:outline-none hover:bg-purple-600 rounded text-lg send">📩Send Message</button>
+    </div>
+  
+  </div>
+</section>
+ <!-- contact section -->
+ 
+ <!-- footer section -->
+   
+  <footer class="text-gray-600 body-font">
+  <div class="container px-5 py-10 mx-auto border-t border-[#CC5CD8] flex md:items-center lg:items-start md:flex-row md:flex-nowrap gap-20 flex-wrap flex-col">
+    <div class="w-64 flex-shrink-0 md:mx-0 mx-auto text-center md:text-left">
+      <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
+        <img src="./images/logo.png" class="h-12 portfolio-logo" alt="">
+      </a>
+      <p class="mt-2 text-sm text-[#CC5CD8]">Frontend Developer |</p> <br>
+      <p class="text-gray-400">Building Fast and Responsive Web applications</p>
+    </div>
+ 
+      
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-[#CC5CD8] text-2xl mb-3 quick-links">Quick Links</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a href="#home" class="text-gray-400 links">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="text-gray-400 links">About Me</a>
+          </li>
+          <li>
+            <a href="#skills" class="text-gray-400 links">Skills</a>
+          </li>
+          <li>
+            <a href="#education" class="text-gray-400 links">Education</a>
+          </li>
+          <li>
+            <a href="#project" class="text-gray-400 links">Projects</a>
+          </li>
+           <li>
+            <a href="#contact" class="text-gray-400 links">contact Me</a>
+          </li>
+        </nav>
+      </div>
+
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-[#CC5CD8] text-2xl mb-3 quick-links">Contact</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <p class="text-gray-400">Email: jaweriajamil357@gmail.com</p>
+          </li>
+          <li>
+            <p class="text-gray-400">Location: <br> Karachi Division, Sindh, Pakistan</p>
+          </li>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="bg-gray-900">
+    <div class="container mx-auto py-4 px-5 flex justify-center flex-wrap flex-col sm:flex-row">
+      <p class="text-gray-500 text-sm text-center sm:text-left">© 2026 Jaweria Jamil —
+        <a href="https://twitter.com/knyttneve" rel="noopener noreferrer" class="text-gray-500 ml-1" target="_blank">All rights reserved</a>
+      </p>
+    </div>
+  </div>
+</footer>  
+
+ <!-- footer section -->
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>
