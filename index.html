@@ -4,12 +4,91 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="./images/icons8-code-20.png" type="image/x-icon">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Personal Portfolio</title>
 </head>
 <body>
-    
+
+  
+<!-- ========== CHATBOT ========== -->
+
+<!-- Floating Chatbot Button -->
+<button
+    id="chatbotToggle"
+    class="chatbot-toggle"
+    aria-label="Open chatbot"
+    type="button"
+>
+    💬
+</button>
+
+<!-- Chatbot Window -->
+<div class="chatbot-container" id="chatbotContainer">
+
+    <!-- Header -->
+    <div class="chatbot-header">
+
+        <div class="chatbot-header-info">
+            <div class="bot-avatar">J</div>
+
+            <div>
+                <h3>Jaweria's Assistant</h3>
+                <span>
+                    <span class="online-dot"></span>
+                    Online
+                </span>
+            </div>
+        </div>
+
+        <button
+            id="chatbotClose"
+            type="button"
+            aria-label="Close chatbot"
+        >
+            ×
+        </button>
+
+    </div>
+
+    <!-- Messages -->
+    <div class="chatbot-messages" id="chatbotMessages">
+
+        <div class="bot-message">
+            Hi! 👋 Welcome to Jaweria's portfolio.
+
+            I'm her virtual assistant. How can I help You. 💜
+        </div>
+
+    </div>
+
+
+    <!-- Input Form -->
+    <form id="chatbotForm" class="chatbot-input-area">
+
+        <input
+            type="text"
+            id="chatbotInput"
+            placeholder="Type your message..."
+            autocomplete="off"
+            required
+        >
+
+        <button type="submit" aria-label="Send message">
+            ➤
+        </button>
+
+    </form>
+
+</div>
+
+<!-- ========== END CHATBOT ========== -->
+
+
+    <div id="scroll-progress"></div>
+  <!-- cursor effect -->
+  <div class="cursor"></div>
+<div class="cursor-dot"></div>
+
     <!-- navbar code start -->
        
 <nav class="bg-black fixed w-full z-20 top-0 start-0">
@@ -17,7 +96,7 @@
     <a href="#" class="flex items-center h-12 space-x-3 ml-5 rtl:space-x-reverse">
         <img src="./images/logo.png" class="h-11 portfolio-logo" alt="Logo"/>
     </a>
-    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base lg:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none" aria-controls="navbar-default" aria-expanded="false">
         <span class="sr-only">Open main menu</span>
         <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="white" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
     </button>
@@ -52,13 +131,13 @@
     <section class="text-gray-600 body-font">
   <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center" id="home">
     <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
-      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-white">Hello, <span class="text-[#CC5CD8]">I'm</span>
-        <br class="hidden lg:inline-block"><span class="text-[#CC5CD8] myname">Jaweria Jamil</span> <br>
-        <span class="text-[27px]">Frontend Developer</span>
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-white">Hello, <span class="text-[#CC5CD8]">I'm</span> <br>
+        <span class="text-[#CC5CD8 myname dynamic-text"></span> <br>
+        
       </h1>
       <p class="mb-8 leading-relaxed text-gray-400">I create responsive and user-friendly web interfaces with modern frontend technologies. Passionate about clean design, smooth user interface, and building interactive websites.</p>
       <div class="flex justify-center">
-        <button class="inline-flex text-white bg-[#CC5CD8] border-0 py-2 px-5 focus:outline-none hover:bg-[#DC5CD9] rounded text-lg hero-btn1"><a href="./images/my resume.pdf" download="My Resume">Download CV</a></button>
+        <button class="inline-flex text-white bg-[#CC5CD8] border-0 py-2 px-5 focus:outline-none hover:bg-[#DC5CD9] rounded text-lg hero-btn1"><a href="./resume.html">View Resume</a></button>
         <button class="ml-4 inline-flex text-gray-700 bg-gray-100 border-0 py-2 px-5 focus:outline-none hover:bg-gray-200 rounded text-lg hero-btn2"><a href="https://github.com/Jaweria-sheikh" target="_blank">View Github</a></button>
       </div>
     </div>
@@ -70,7 +149,7 @@
 <!-- hero section code end -->
 
 <!-- about section -->
-   <section class="text-gray-600 body-font">
+   <section class="text-gray-600 body-font reveal-left">
   <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center" id="about">
     <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0 me">
       <img class="object-cover object-center about-pic" alt="hero" src="./images/jav.png">
@@ -97,7 +176,7 @@
 <!-- about section -->
 
 <!-- skill section -->
-    <section class="text-gray-600 body-font">
+    <section class="text-gray-600 body-font reveal-left">
   <div class="container px-5 py-24 mx-auto" id="skills">
      <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
       <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">My Skills</h1>
@@ -122,7 +201,7 @@
 <div class="w-full bg-gray-600 rounded-full h-3">
   <div class="bg-[#CC5CD8] h-3 rounded-full html" style="width: 95%"></div>
 </div>
-<br><br>
+<br>
 
 <div class="flex justify-between mb-1">
   <span class="text-sm font-medium text-white text-body">CSS</span>
@@ -131,14 +210,22 @@
 <div class="w-full bg-gray-600 rounded-full h-3">
   <div class="bg-[#CC5CD8] h-3 rounded-full css" style="width: 93%"></div>
 </div>
-<br><br>
+<br>
 
 <div class="flex justify-between mb-1">
   <span class="text-sm font-medium text-white text-body">JavaScript</span>
-  <span class="text-sm font-medium text-gray-400 text-body">70%</span>
+  <span class="text-sm font-medium text-gray-400 text-body">80%</span>
 </div>
 <div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full javascript" style="width: 70%"></div>
+  <div class="bg-[#CC5CD8] h-3 rounded-full javascript" style="width: 80%"></div>
+</div>
+ <br>
+<div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">ReactJS</span>
+  <span class="text-sm font-medium text-gray-400 text-body">60%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full react" style="width: 60%"></div>
 </div>
          
         </div>
@@ -148,7 +235,7 @@
           <a class="inline-flex items-center">
             <img alt="testimonial" src="./images/icons8-tools-20.png" class="w-6 h-6 rounded-full bg-gray-200 flex-shrink-0 object-cover object-center">
             <span class="flex-grow flex flex-col pl-4">
-              <span class="title-font font-medium text-[17px] text-white">Frameworks & Tools:</span>
+              <span class="title-font font-medium text-[17px] text-white">Library, Frameworks & Tools:</span>
             </span>
           </a>
          <div class="flex justify-between mb-1">
@@ -158,23 +245,32 @@
 <div class="w-full bg-gray-600 rounded-full h-3">
   <div class="bg-[#CC5CD8] h-3 rounded-full html tailwind" style="width: 90%"></div>
 </div>
-<br><br>
+<br>
 
  <div class="flex justify-between mb-1">
   <span class="text-sm font-medium text-white text-body">Github/Git</span>
-  <span class="text-sm font-medium text-gray-400 text-body">75%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html git" style="width: 75%"></div>
-</div>
-<br><br>
-
- <div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">Canva Design</span>
   <span class="text-sm font-medium text-gray-400 text-body">80%</span>
 </div>
 <div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html canva" style="width: 80%"></div>
+  <div class="bg-[#CC5CD8] h-3 rounded-full html git" style="width: 80%"></div>
+</div>
+<br>
+
+ <div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">Firebase</span>
+  <span class="text-sm font-medium text-gray-400 text-body">70%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full html canva" style="width: 70%"></div>
+</div>
+
+<br>
+<div class="flex justify-between mb-1">
+  <span class="text-sm font-medium text-white text-body">Gsap</span>
+  <span class="text-sm font-medium text-gray-400 text-body">70%</span>
+</div>
+<div class="w-full bg-gray-600 rounded-full h-3">
+  <div class="bg-[#CC5CD8] h-3 rounded-full html gsap" style="width: 70%"></div>
 </div>
          
         </div>
@@ -185,7 +281,7 @@
 <!-- skill section -->
 
 <!-- education section -->
-    <section class="text-gray-600 body-font">
+    <section class="text-gray-600 body-font reveal-right">
   <div class="container px-5 py-24 mx-auto flex flex-wrap" id="education">
     <div class="flex flex-wrap w-full mb-10 flex-col items-center text-center">
       <h1 class="sm:text-3xl text-2xl font-medium title-font mb-3 text-[#CC5CD8] heading">My Education</h1>
@@ -239,7 +335,7 @@
  
  <!-- project section -->
   
-   <section class="text-gray-600 body-font">
+   <section class="text-gray-600 body-font reveal-left">
   <div class="container px-5 py-24 -mt-8 mx-auto" id="project">
        <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
       <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">My projects</h1>
@@ -249,36 +345,36 @@
     <div class="flex flex-wrap -m-4">
       <div class="p-4 md:w-1/3">
         <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/one.PNG" alt="icecream">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project1.PNG" alt="Resume-Builder">
           <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">ICE CREAM WEBSITE</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">An ice cream website showcasing delicious flavors with a smooth, user-friendly interface.</p>
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Dynamic CV/Resume Builder</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">It allows users to create, customize, preview, and download professional resumes with ease.</p>
             <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://creamybliss.netlify.app/" target="_blank">View Projects</a></button>
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://dynamiccv-resume-builder.netlify.app/" target="_blank">View Projects</a></button>
             </div>
           </div>
         </div>
       </div>
       <div class="p-4 md:w-1/3">
         <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/two.PNG" alt="icecream">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project2.PNG" alt="File-sharing-applicatiom">
           <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">CAR WEBSITE</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A car website featuring responsive layouts, and interactive vehicle showcases.</p>
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">File & text Sharing Application</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A simple and responsive file and text sharing application. designed for quick and easy sharing.</p>
             <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://drive-novaa.netlify.app/" target="_blank">View Projects</a></button>
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://airrshare.netlify.app/" target="_blank">View Projects</a></button>
             </div>
           </div>
         </div>
       </div>
       <div class="p-4 md:w-1/3">
         <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/three.PNG" alt="icecream">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project 3.PNG" alt="E-commerce-Store">
           <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">MS WORD</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A mini MS Word clone with text editing, formatting tools, and a clean user-friendly interface.</p>
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">ShopEase Modern Online Store</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A modern and responsive e-commerce website designed for easy and seamless online shopping.</p>
             <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://mswordpro.netlify.app/" target="_blank">View Projects</a></button>
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://shopp-easee.netlify.app/" target="_blank">View Projects</a></button>
             </div>
           </div>
         </div>
@@ -288,36 +384,36 @@
     <div class="flex flex-wrap -m-4">
       <div class="p-4 md:w-1/3">
         <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/four.PNG" alt="icecream">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project4.PNG" alt="icecream">
           <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">QR code Generator</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A QR code generator that quickly creates customizable QR codes with a simple and responsive design.</p>
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Image Gallery</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A responsive image gallery with category filters, interactive previews, and a lightbox.</p>
             <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/QR-code-generator/" target="_blank">View Projects</a></button>
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/image-gallery/" target="_blank">View Projects</a></button>
             </div>
           </div>
         </div>
       </div>
       <div class="p-4 md:w-1/3">
         <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/five.PNG" alt="icecream">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project5.PNG" alt="icecream">
           <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Counter app</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A counter app with increment, decrement, and reset functionality in a clean user interface.</p>
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Animated Donut Website</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">An interactive donut website featuring smooth animations, and vibrant colors</p>
             <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/Counter-app-/" target="_blank">View Projects</a></button>
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://donut-website-gsap.vercel.app/" target="_blank">View Projects</a></button>
             </div>
           </div>
         </div>
       </div>
       <div class="p-4 md:w-1/3">
         <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/seven.PNG" alt="icecream">
+          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project6.PNG" alt="icecream">
           <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Number Guessing game</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A fun number guessing game with random number generation, hints, and a simple interactive interface.</p>
+            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">stopwatch</h2>
+            <p class="leading-relaxed text-gray-400 mb-3 pro-para">An interactive stopwatch App for accurate time tracking with simple and smooth controls.</p>
             <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/Number-Guessing-Game/" target="_blank">View Projects</a></button>
+               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://stop-watch-react-js-eight.vercel.app/" target="_blank">View Projects</a></button>
             </div>
           </div>
         </div>
@@ -329,7 +425,7 @@
  <!-- project section -->
 
  <!-- contact section -->
-     <section class="text-gray-600 body-font">
+     <section class="text-gray-600 body-font reveal-right">
   <div class="container px-5 py-24 mx-auto flex flex-wrap items-center" id="contact">
      <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
       <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">Get in Touch</h1>
@@ -367,21 +463,77 @@
 
     </div>
    
-    <div class="lg:w-2/6 md:w-1/2 bg-gray-800 rounded-lg p-5 flex flex-col md:ml-auto w-full mt-10 md:mt-0 form">
-      <div class="relative mb-4">
-        <label for="full-name" class="leading-7 text-sm text-[#CC5CD8]">Full Name</label>
-        <input type="text" id="full-name" name="full-name" class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
-      </div>
-      <div class="relative mb-4">
-        <label for="email" class="leading-7 text-sm text-[#CC5CD8]">Email</label>
-        <input type="email" id="email" name="email" class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
-      </div>
-      <div class="relative mb-4">
-        <label for="textarea" class="leading-7 text-sm text-[#CC5CD8]">Message</label>
-        <input type="textarea" id="email" name="email" class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-4 px-5 leading-8 transition-colors duration-200 ease-in-out">
-      </div>
-      <button class="text-white bg-purple-500 border-0 py-2 px-8 focus:outline-none hover:bg-purple-600 rounded text-lg send">📩Send Message</button>
+    <form
+    id="contact-form"
+    action="https://formsubmit.co/ajax/jaweriajamil357@gmail.com"
+    method="POST"
+    class="lg:w-2/6 md:w-1/2 bg-gray-800 rounded-lg p-5 flex flex-col md:ml-auto w-full mt-10 md:mt-0 form"
+>
+
+    <div class="relative mb-4">
+        <label for="full-name" class="leading-7 text-sm text-[#CC5CD8]">
+            Full Name
+        </label>
+
+        <input
+            type="text"
+            id="full-name"
+            name="name"
+            required
+            class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-1 px-3 leading-8"
+        >
     </div>
+
+
+    <div class="relative mb-4">
+        <label for="email" class="leading-7 text-sm text-[#CC5CD8]">
+            Email
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-1 px-3 leading-8"
+        >
+    </div>
+
+
+    <div class="relative mb-4">
+        <label for="message" class="leading-7 text-sm text-[#CC5CD8]">
+            Message
+        </label>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="2"
+            required
+            class="w-full bg-gray-600 rounded focus:border-purple-500 focus:ring-2 focus:ring-purple-200 text-base outline-none text-gray-300 py-4 px-5"
+        ></textarea>
+    </div>
+
+
+    <!-- Success/Error message -->
+    <p id="form-message" class="text-center mb-3"></p>
+
+
+    <button
+        type="submit"
+        class="text-white bg-purple-500 border-0 py-2 px-8 focus:outline-none hover:bg-purple-600 rounded text-lg send"
+    >
+        📩 Send Message
+    </button>
+
+
+    <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="hidden" name="_template" value="table">
+
+</form>
   
   </div>
 </section>
@@ -446,8 +598,18 @@
   </div>
 </footer>  
 
+ <button
+    id="back-to-top"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+>
+    ↑
+</button>
+
  <!-- footer section -->
   <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+  <script src="app.js"></script>
 
 </body>
 </html>

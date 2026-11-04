@@ -1,0 +1,1239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Resume | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- PDF Download Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js"></script>
+
+  <style>
+    /* =================================
+       YOUR PORTFOLIO COLOR THEME
+    ================================= */
+
+    :root {
+      --primary: rgb(192, 25, 192);
+      --secondary: rgb(189, 31, 189);
+      --purple: rgb(185, 35, 231);
+      --medium-pink: rgb(192, 71, 192);
+      --deep-pink: rgb(181, 37, 181);
+      --light-pink: rgb(231, 84, 231);
+
+      --bg: #05050a;
+      --card: #0b0a12;
+      --card-light: #100c19;
+
+      --text: #f8f0ff;
+      --muted: #c9bdd4;
+      --border: rgba(192, 25, 192, 0.28);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(
+          ellipse at 10% 5%,
+          rgba(192, 25, 192, 0.15),
+          transparent 36%
+        ),
+        radial-gradient(
+          ellipse at 90% 45%,
+          rgba(185, 35, 231, 0.11),
+          transparent 35%
+        ),
+        var(--bg);
+      min-height: 100vh;
+      padding: 30px 18px 55px;
+      overflow-x: hidden;
+      animation: pageSlide .7s ease;
+    }
+    body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:
+  linear-gradient(rgba(255, 0, 225, 0.128) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(255, 0, 242, 0.103) 1px, transparent 1px);
+
+  background-size:60px 60px;
+  z-index:-1;
+}
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    /* =================================
+       BACKGROUND GLOW
+    ================================= */
+
+    .ambient-glow {
+      position: fixed;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: var(--primary);
+      filter: blur(150px);
+      opacity: 0.12;
+      pointer-events: none;
+      z-index: -1;
+      top: 10%;
+      left: -150px;
+    }
+
+    .ambient-glow.second {
+      top: 55%;
+      left: auto;
+      right: -170px;
+      background: var(--purple);
+    }
+
+    /* =================================
+       TOP NAVIGATION
+    ================================= */
+
+    .topbar {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      animation: slideDown 0.7s ease both;
+    }
+
+    .back-btn,
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 19px;
+      border-radius: 40px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .back-btn {
+      color: var(--light-pink);
+      background: rgba(192, 25, 192, 0.07);
+      border: 1px solid var(--border);
+    }
+
+    .back-btn:hover {
+      background: rgba(192, 25, 192, 0.17);
+      border-color: var(--light-pink);
+      transform: translateY(-3px);
+      box-shadow: 0 0 18px rgba(192, 25, 192, 0.15);
+    }
+
+    .download-btn {
+      color: #fff;
+      background: linear-gradient(
+        135deg,
+        rgb(192, 25, 192),
+        rgb(185, 35, 231),
+        rgb(231, 84, 231)
+      );
+      border: 1px solid var(--light-pink);
+      box-shadow: 0 0 20px rgba(192, 25, 192, 0.22);
+    }
+
+    .download-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 30px rgba(185, 35, 231, 0.45);
+    }
+
+    .download-btn:disabled {
+      opacity: 0.65;
+      cursor: wait;
+      transform: none;
+    }
+
+    /* =================================
+       RESUME MAIN CONTAINER
+    ================================= */
+
+    .resume {
+      width: 100%;
+      max-width: 1000px;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 18px;
+
+      background: linear-gradient(
+        145deg,
+        #0e0a19,
+        #08070f 65%,
+        #0b0813
+      );
+
+      border: 1px solid rgba(192, 25, 192, 0.32);
+
+      box-shadow:
+        0 25px 90px rgba(0, 0, 0, 0.48),
+        0 0 35px rgba(192, 25, 192, 0.05);
+
+      animation: resumeReveal 1s cubic-bezier(.2, .8, .2, 1) both;
+    }
+
+    /* =================================
+       RESUME HEADER
+    ================================= */
+
+    .resume-header {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 35px;
+      min-height: 350px;
+      padding: 55px 60px;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .header-circle {
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(192, 25, 192, 0.2);
+      border-radius: 50%;
+      top: -110px;
+      right: -35px;
+      pointer-events: none;
+    }
+
+    .header-content {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .eyebrow {
+      color: var(--light-pink);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      letter-spacing: 6px;
+      margin-bottom: 20px;
+    }
+
+    .resume-name {
+      color: var(--text);
+      font-size: clamp(35px, 5vw, 62px);
+      font-weight: 800;
+      letter-spacing: -2px;
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+      text-shadow: 0 0 28px rgba(192, 25, 192, 0.12);
+    }
+
+    /* Animated underline */
+
+    .name-underline {
+      width: min(100%, 420px);
+      height: 25px;
+      margin: 18px 0;
+    }
+
+    .name-underline svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .name-underline path {
+      fill: none;
+      stroke: var(--light-pink);
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      animation: drawLine 1.7s 0.5s ease forwards;
+    }
+
+    .job-title {
+      color: #e4a0f3;
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .job-title span {
+      color: var(--purple);
+      padding: 0 8px;
+    }
+
+    /* Contact information */
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px 32px;
+    }
+
+    .contact-item {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .contact-item small {
+      display: block;
+      color: #c78bda;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      letter-spacing: 2px;
+      margin-bottom: 7px;
+    }
+
+    .contact-item p,
+    .contact-item a {
+      color: #ded1e9;
+      font-size: 14px;
+      line-height: 1.7;
+      overflow-wrap: anywhere;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      color: var(--light-pink);
+    }
+
+    /* =================================
+       PROFILE PHOTO
+    ================================= */
+
+    .profile-frame {
+      flex-shrink: 0;
+      width: 185px;
+      height: 185px;
+      padding: 8px;
+      border-radius: 50%;
+
+      background: linear-gradient(
+        135deg,
+        rgb(192, 25, 192),
+        rgb(185, 35, 231),
+        rgb(231, 84, 231)
+      );
+
+      box-shadow:
+        0 0 0 7px rgba(192, 25, 192, 0.08),
+        0 0 35px rgba(192, 25, 192, 0.3);
+
+      animation: photoFloat 4s ease-in-out infinite;
+    }
+
+    .profile-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50%;
+      border: 3px solid #0b0713;
+      background: #171020;
+    }
+
+    /* =================================
+       RESUME CONTENT
+    ================================= */
+
+    .resume-content {
+      padding: 25px 60px 55px;
+    }
+
+    .resume-section {
+      margin-top: 36px;
+      animation: sectionReveal 0.8s ease both;
+    }
+
+    .resume-section:nth-child(2) {
+      animation-delay: 0.1s;
+    }
+
+    .resume-section:nth-child(3) {
+      animation-delay: 0.2s;
+    }
+
+    .resume-section:nth-child(4) {
+      animation-delay: 0.3s;
+    }
+
+    .resume-section:nth-child(5) {
+      animation-delay: 0.4s;
+    }
+
+    .resume-section:nth-child(6) {
+      animation-delay: 0.5s;
+    }
+
+    .resume-section:nth-child(7) {
+      animation-delay: 0.6s;
+    }
+
+    .resume-section:nth-child(8) {
+      animation-delay: 0.7s;
+    }
+
+    /* Section heading */
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding-bottom: 13px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(192, 25, 192, 0.23);
+    }
+
+    .section-number {
+      flex-shrink: 0;
+      padding: 5px 10px;
+      color: var(--light-pink);
+      background: rgba(192, 25, 192, 0.07);
+      border: 1px solid rgba(192, 25, 192, 0.5);
+      border-radius: 6px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 0 12px rgba(192, 25, 192, 0.07);
+    }
+
+    .section-heading h2 {
+      color: #f4eaff;
+      font-size: 23px;
+      font-weight: 750;
+      letter-spacing: -0.5px;
+      overflow-wrap: anywhere;
+    }
+
+    /* Bullet list */
+
+    .details-list {
+      list-style: none;
+    }
+
+    .details-list li {
+      position: relative;
+      padding-left: 21px;
+      margin: 13px 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+
+    .details-list li::before {
+      content: "";
+      position: absolute;
+      top: 13px;
+      left: 0;
+      width: 10px;
+      height: 2px;
+      background: var(--light-pink);
+      box-shadow: 0 0 9px rgba(185, 35, 231, 0.5);
+    }
+
+    .details-list strong {
+      color: #e9a8f4;
+    }
+
+    /* =================================
+       EDUCATION / EXPERIENCE / PROJECTS
+    ================================= */
+
+    .entry {
+      position: relative;
+      padding: 0 0 18px 21px;
+      margin-bottom: 12px;
+      border-left: 1px solid rgba(192, 25, 192, 0.35);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry::before {
+      content: "";
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      left: -4.5px;
+      top: 6px;
+      border-radius: 50%;
+      background: var(--light-pink);
+      box-shadow: 0 0 12px rgba(192, 25, 192, 0.55);
+    }
+
+    .entry h3 {
+      color: #f3e6ff;
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 6px;
+      overflow-wrap: anywhere;
+    }
+
+    .entry .meta {
+      color: #db91e8;
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 7px;
+      overflow-wrap: anywhere;
+    }
+
+    .entry p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+
+    /* =================================
+       SKILLS
+    ================================= */
+
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+    }
+
+    .skill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 17px;
+      color: #edc6fa;
+      background: rgba(192, 25, 192, 0.07);
+      border: 1px solid rgba(192, 25, 192, 0.35);
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .skill:hover {
+      color: #fff;
+      background: rgba(192, 25, 192, 0.2);
+      border-color: var(--light-pink);
+      box-shadow: 0 0 15px rgba(192, 25, 192, 0.15);
+      transform: translateY(-3px);
+    }
+
+    /* =================================
+       FOOTER
+    ================================= */
+
+    .resume-footer {
+      padding: 24px 15px;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      color: #b6a1c5;
+      font-size: 12px;
+      line-height: 1.8;
+      letter-spacing: 1px;
+    }
+
+    .resume-footer span {
+      color: var(--light-pink);
+    }
+
+    /* =================================
+       ANIMATIONS
+    ================================= */
+
+    @keyframes resumeReveal {
+      from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.985);
+        filter: blur(5px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes sectionReveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes photoFloat {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes drawLine {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    /* =================================
+       PDF EXPORT MODE
+    ================================= */
+
+    .resume.pdf-mode {
+      width: 100%;
+      max-width: none;
+      border-radius: 0;
+      box-shadow: none;
+      animation: none !important;
+      filter: none !important;
+    }
+
+    .resume.pdf-mode .resume-section,
+    .resume.pdf-mode .resume-header,
+    .resume.pdf-mode .profile-frame {
+      animation: none !important;
+    }
+
+    .resume.pdf-mode .name-underline path {
+      animation: none !important;
+      stroke-dashoffset: 0;
+    }
+
+    /* =================================
+       RESPONSIVE DESIGN
+    ================================= */
+
+    @media (max-width: 700px) {
+      body {
+        padding: 18px 10px 35px;
+      }
+
+      .topbar {
+        margin-bottom: 16px;
+      }
+
+      .back-btn,
+      .download-btn {
+        gap: 7px;
+        padding: 11px 12px;
+        font-size: 12px;
+      }
+
+      .resume {
+        border-radius: 12px;
+      }
+
+      .resume-header {
+        padding: 35px 23px;
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 26px;
+      }
+
+      .profile-frame {
+        width: 130px;
+        height: 130px;
+        align-self: center;
+      }
+
+      .header-content {
+        width: 100%;
+      }
+
+      .resume-name {
+        font-size: clamp(32px, 8vw, 45px);
+        letter-spacing: -1px;
+      }
+
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 4px;
+      }
+
+      .job-title {
+        font-size: 16px;
+        margin-bottom: 20px;
+      }
+
+      .contact-info {
+        gap: 17px 20px;
+      }
+
+      .contact-item p,
+      .contact-item a {
+        font-size: 13px;
+      }
+
+      .resume-content {
+        padding: 10px 23px 35px;
+      }
+
+      .resume-section {
+        margin-top: 30px;
+      }
+
+      .section-heading {
+        gap: 10px;
+      }
+
+      .section-heading h2 {
+        font-size: 19px;
+      }
+
+      .section-number {
+        font-size: 11px;
+        padding: 5px 8px;
+      }
+
+      .details-list li {
+        font-size: 14px;
+      }
+
+      .entry h3 {
+        font-size: 15px;
+      }
+
+      .entry p {
+        font-size: 13px;
+      }
+
+      .skill {
+        padding: 9px 12px;
+        font-size: 12px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      body {
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+      .topbar {
+        gap: 7px;
+      }
+
+      .back-btn,
+      .download-btn {
+        gap: 5px;
+        padding: 10px 8px;
+        font-size: 11px;
+      }
+
+      .resume-header {
+        padding: 28px 16px;
+      }
+
+      .resume-content {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .section-heading h2 {
+        font-size: 17px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background effects -->
+  <div class="ambient-glow"></div>
+  <div class="ambient-glow second"></div>
+
+  <!-- Top buttons -->
+  <nav class="topbar" data-html2canvas-ignore="true">
+
+    <!-- Change index.html if your main file has a different name -->
+    <a href="index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i>
+      Back to Portfolio
+    </a>
+
+    <button id="download-btn" class="download-btn" type="button">
+      <i class="fa-solid fa-download"></i>
+      <span>Download Resume</span>
+    </button>
+
+  </nav>
+
+  <!-- =================================
+       RESUME START
+  ================================== -->
+
+  <main class="resume" id="resume">
+
+    <!-- HEADER -->
+    <header class="resume-header">
+
+      <div class="header-circle"></div>
+
+      <div class="header-content">
+
+        <p class="eyebrow">R É S U M É</p>
+
+        <!-- ADD YOUR NAME -->
+        <h1 class="resume-name">Jaweria Jamil</h1>
+
+        <!-- Animated underline -->
+        <div class="name-underline">
+          <svg viewBox="0 0 450 25" preserveAspectRatio="none">
+            <path d="M3 14 C65 -2, 95 27, 155 12 S250 0, 305 15 S395 22, 447 5"/>
+          </svg>
+        </div>
+
+        <!-- ADD YOUR JOB TITLE -->
+        <p class="job-title">
+          Frontend Developer <span>•</span> 
+        </p>
+
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+
+          <div class="contact-item">
+            <small>EMAIL</small>
+            <a href="mailto:your@email.com">jaweriajamil357@gmail.com</a>
+          </div>
+
+          <div class="contact-item">
+            <small>LOCATION</small>
+            <p>Karachi, Pakistan</p>
+          </div>
+
+          <!-- <div class="contact-item">
+            <small>LINKEDIN</small>
+            <a href="https://www.linkedin.com/in/jaweria-jamil-12257a3a1/"
+               target="_blank">
+              Jaweria Jamil
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <small>GITHUB</small>
+            <a href="https://github.com/Jaweria-sheikh"
+               target="_blank">
+              Jaweria-sheikh
+            </a>
+          </div> -->
+
+        </div>
+      </div>
+
+      <!-- ADD YOUR PHOTO -->
+      <div class="profile-frame">
+        <img
+          src="./images/jav.png"
+          alt="My profile photo"
+          onerror="this.style.display='none'"
+        >
+      </div>
+
+    </header>
+
+    <!-- RESUME SECTIONS -->
+    <div class="resume-content">
+
+      <!-- 01: PERSONAL INFORMATION -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h2>Personal Information</h2>
+        </div>
+
+        <ul class="details-list">
+          <li><strong>Full Name:</strong> Jaweria</li>
+          <li><strong>Father's Name:</strong> Muhammad Jamil</li>
+          <li><strong>Nationality:</strong> Pakistani</li>
+          <li><strong>Languages:</strong> Urdu, English</li>
+        </ul>
+
+      </section>
+
+      <!-- 02: ABOUT ME -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h2>About Me</h2>
+        </div>
+
+        <ul class="details-list">
+          <li>
+            A passionate frontend developer who enjoys creating
+            responsive, interactive and visually appealing websites.
+            Interested in learning modern web technologies and
+            building practical projects to improve development skills.
+          </li>
+        </ul>
+
+      </section>
+
+      <!-- 03: EDUCATION -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="entry">
+          <h3>🎓 Matriculation (Science)</h3>
+          <div class="meta">
+            Completed in 2024
+          </div>
+          <p>
+           Completed secondary education with Science subjects. <br>
+           Participated in academic and technical activities.
+          </p>
+        </div>
+
+         <div class="entry">
+          <h3>🎓 Intermediate (Pre-Medical)</h3>
+          <div class="meta">
+            2024 – 2026
+          </div>
+          <p>
+          Focused on Biology, Physics, and Chemistry. <br>
+          Developing strong analytical and problem-solving skills.
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>Modern Web and App Development Course</h3>
+          <div class="meta">
+            Saylani IT Training• 2025 – Present
+          </div>
+          <p>
+            Skilled in HTML, CSS, JavaScript and ReactJS. <br>
+          Building responsive websites and modern web applications.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- 04: TECHNICAL SKILLS -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">04</span>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-wrap">
+          <span class="skill">HTML5</span>
+          <span class="skill">CSS3</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React.js</span>
+          <span class="skill">Tailwind CSS</span>
+          <span class="skill">Firebase</span>
+          <span class="skill">Git & GitHub</span>
+          <span class="skill">Responsive Design</span>
+        </div>
+
+      </section>
+
+      <!-- 05: PROJECTS -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">05</span>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="entry">
+          <h3>Personal Portfolio Website</h3>
+          <div class="meta">
+            HTML, CSS, JavaScript
+          </div>
+          <p>
+            A responsive portfolio website showcasing my skills,
+            projects, education and contact information.
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>Resume Builder</h3>
+          <div class="meta">
+            HTML, CSS, Javascript, Firebase
+          </div>
+          <p>
+           It allows users to create, customize, preview, and download professional resumes with ease.
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>File and Text Sharing Application</h3>
+          <div class="meta">
+            HTML, CSS, JavaScript, Firebase, Cloudinary
+          </div>
+          <p>
+            A simple and responsive file and text sharing application. designed for quick and easy sharing.
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>E-commerce Website</h3>
+          <div class="meta">
+          HTML, CSS, JavaScript
+          </div>
+          <p>
+            A modern and responsive e-commerce website designed for easy and seamless online shopping.
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>Real Time Chat-App</h3>
+          <div class="meta">
+          HTML, CSS, JavaScript, Firebase, Cloudinary
+          </div>
+          <p>
+            A responsive real-time chat app with messaging, media sharing, group chats, and status updates.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- 06: EXPERIENCE -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">06</span>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="entry">
+          <h3>frontend Development Intern</h3>
+          <div class="meta">
+            CodeAlpha <br>
+            Internee.pk 
+          </div>
+          <p>
+           Worked on multiple frontend projects and practical implementations.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- 07: CERTIFICATES -->
+      <!-- <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">07</span>
+          <h2>Certificates & Achievements</h2>
+        </div>
+
+        <ul class="details-list">
+          <li>
+            <strong>Certificate:</strong> Your Certificate Name
+          </li>
+          <li>
+            <strong>Assessment:</strong> Your Assessment Name
+          </li>
+          <li>
+            <strong>Achievement:</strong> Your Achievement
+          </li>
+        </ul>
+
+      </section> -->
+
+      <!-- 08: ADDITIONAL SKILLS -->
+      <section class="resume-section">
+
+        <div class="section-heading">
+          <span class="section-number">08</span>
+          <h2>Additional Skills</h2>
+        </div>
+
+        <div class="skills-wrap">
+          <span class="skill">Communication</span>
+          <span class="skill">Problem Solving</span>
+          <span class="skill">Teamwork</span>
+          <span class="skill">Time Management</span>
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <!-- <footer class="resume-footer">
+      Designed with <span>♥</span> | Your Name
+    </footer> -->
+
+  </main>
+
+  <!-- =================================
+       JAVASCRIPT: PDF DOWNLOAD
+  ================================== -->
+
+  <script>
+    const downloadBtn = document.getElementById("download-btn");
+    const resume = document.getElementById("resume");
+
+    downloadBtn.addEventListener("click", async () => {
+
+      if (typeof html2pdf === "undefined") {
+        alert(
+          "PDF library could not load. Please check your internet connection and try again."
+        );
+        return;
+      }
+
+      const buttonText = downloadBtn.querySelector("span");
+      const originalText = buttonText.textContent;
+
+      downloadBtn.disabled = true;
+      buttonText.textContent = "Preparing PDF...";
+
+      try {
+
+        // Wait for fonts to finish loading
+        if (document.fonts && document.fonts.ready) {
+          await document.fonts.ready;
+        }
+
+        // Wait for the profile image, if one is available
+        const profileImage = resume.querySelector(".profile-frame img");
+
+        if (
+          profileImage &&
+          profileImage.style.display !== "none" &&
+          !profileImage.complete
+        ) {
+          await new Promise(resolve => {
+            profileImage.onload = resolve;
+            profileImage.onerror = resolve;
+          });
+        }
+
+        // Disable animations during PDF rendering
+        resume.classList.add("pdf-mode");
+
+        await new Promise(resolve => requestAnimationFrame(resolve));
+
+        const options = {
+          margin: [8, 8, 8, 8],
+
+          filename: "My-Resume.pdf",
+
+          image: {
+            type: "jpeg",
+            quality: 0.98
+          },
+
+          html2canvas: {
+            scale: 2,
+            useCORS: true,
+            backgroundColor: "#08070f",
+            scrollY: 0
+          },
+
+          jsPDF: {
+            unit: "mm",
+            format: "a4",
+            orientation: "portrait"
+          },
+
+          pagebreak: {
+            mode: ["css", "legacy"],
+            avoid: [
+              ".entry",
+              ".section-heading",
+              ".skills-wrap"
+            ]
+          }
+        };
+
+        await html2pdf()
+          .set(options)
+          .from(resume)
+          .save();
+
+      } catch (error) {
+
+        console.error("Resume PDF download failed:", error);
+
+        alert(
+          "Unable to download the resume. Please try again."
+        );
+
+      } finally {
+
+        resume.classList.remove("pdf-mode");
+
+        downloadBtn.disabled = false;
+        buttonText.textContent = originalText;
+
+      }
+
+    });
+  </script>
+
+</body>
+</html>
+
