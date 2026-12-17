@@ -4,8 +4,8 @@
 
 const words = [
     "Jaweria Jamil",
-    "Frontend Developer",
-    "UI/UX Designer"
+    "MERN Stack Developer",
+    "Web Developer"
 ];
 
 let wordIndex = 0;
@@ -462,7 +462,7 @@ function getBotReply(message) {
         message.includes("jaweria")
     ) {
 
-        return "Jaweria Jamil is a Frontend Developer and UI/UX Designer passionate about creating attractive and user-friendly websites. 💜";
+        return "Jaweria Jamil is a Mern Stack Developer passionate about creating attractive and user-friendly websites. 💜";
 
     }
 
@@ -473,7 +473,7 @@ function getBotReply(message) {
         message.includes("tech stack")
     ) {
 
-        return "Jaweria's skills include HTML, CSS, JavaScript, Tailwind CSS, React, Firebase and Git/GitHub.";
+        return "Jaweria's skills include HTML, CSS, JavaScript, Tailwind CSS, Reactjs, Firebase, Nodejs, Expressjs, and Mongodb.";
 
     }
 
@@ -483,7 +483,7 @@ function getBotReply(message) {
         message.includes("portfolio")
     ) {
 
-        return "Jaweria has developed several projects, including Velora Chat App, QuickServe, DynamicCV, Lavelle, Scentora, calculators, password generators and more.";
+        return "Jaweria has developed several projects, including Velora Chat App, Sahulat App, E-commerce Websites, QuickServe, DynamicCV Builder, Scentora and more.";
 
     }
 
@@ -529,7 +529,7 @@ function getBotReply(message) {
     // Experience
     else if (message.includes("experience")) {
 
-        return "Jaweria is building practical experience through frontend projects, learning and development tasks.";
+        return "Jaweria is building practical experience through frontend and backend projects, learning and development tasks.";
 
     }
 
@@ -659,3 +659,59 @@ if (chatbotForm && chatbotInput) {
 }
 
 
+
+// Circular Skills Progress Animation
+
+const skillCircles = document.querySelectorAll(".circle-progress");
+
+const circleObserver = new IntersectionObserver(
+  (entries, observer) => {
+
+    entries.forEach((entry) => {
+
+      if (entry.isIntersecting) {
+
+        const circle = entry.target;
+        const targetPercent = Number(circle.dataset.percent);
+        const percentageText = circle.querySelector(".percentage");
+
+        let currentPercent = 0;
+        const duration = 1800;
+        const startTime = performance.now();
+
+        function animateCircle(currentTime) {
+
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+
+          // Smooth easing
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+
+          currentPercent = Math.round(targetPercent * easedProgress);
+
+          const degrees = (currentPercent / 100) * 360;
+
+          circle.style.setProperty("--progress", `${degrees}deg`);
+          percentageText.textContent = `${currentPercent}%`;
+
+          if (progress < 1) {
+            requestAnimationFrame(animateCircle);
+          }
+        }
+
+        requestAnimationFrame(animateCircle);
+
+        observer.unobserve(circle);
+      }
+
+    });
+
+  },
+  {
+    threshold: 0.3
+  }
+);
+
+skillCircles.forEach((circle) => {
+  circleObserver.observe(circle);
+});

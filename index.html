@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+ />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Personal Portfolio</title>
 </head>
@@ -112,11 +116,15 @@
           <a href="#skills" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Skills</a>
         </li>
         <li>
+          <a href="#project" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Projects</a>
+        </li>
+        <li>
           <a href="#education" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Education</a>
         </li>
         <li>
-          <a href="#project" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Projects</a>
+          <a href="#services" class="block py-2 px-3 text-white hover:text-[#CC5CD8] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav">Services</a>
         </li>
+        
         <li>
           <a href="#contact" class="block py-2 px-3 text-white rounded md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent contact-btn">Contact</a>
         </li>
@@ -135,7 +143,7 @@
         <span class="text-[#CC5CD8 myname dynamic-text"></span> <br>
         
       </h1>
-      <p class="mb-8 leading-relaxed text-gray-400">I create responsive and user-friendly web interfaces with modern frontend technologies. Passionate about clean design, smooth user interface, and building interactive websites.</p>
+      <p class="mb-8 leading-relaxed text-gray-400">I specialize in developing modern, scalable, and high-performance web applications using the MERN stack, transforming ideas into seamless digital experiences.</p>
       <div class="flex justify-center">
         <button class="inline-flex text-white bg-[#CC5CD8] border-0 py-2 px-5 focus:outline-none hover:bg-[#DC5CD9] rounded text-lg hero-btn1"><a href="./resume.html">View Resume</a></button>
         <button class="ml-4 inline-flex text-gray-700 bg-gray-100 border-0 py-2 px-5 focus:outline-none hover:bg-gray-200 rounded text-lg hero-btn2"><a href="https://github.com/Jaweria-sheikh" target="_blank">View Github</a></button>
@@ -149,288 +157,1071 @@
 <!-- hero section code end -->
 
 <!-- about section -->
-   <section class="text-gray-600 body-font reveal-left">
-  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center" id="about">
-    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0 me">
-      <img class="object-cover object-center about-pic" alt="hero" src="./images/jav.png">
+
+<!-- ABOUT SECTION -->
+
+<section class="text-gray-600 body-font reveal-left">
+
+  <div class="container mx-auto px-5 py-24" id="about">
+
+    <!-- ABOUT SECTION HEADING -->
+    <div class="mb-16 text-center">
+
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#CC5CD8]/30 bg-[#CC5CD8]/10 px-6 py-2 text-sm font-semibold text-[#CC5CD8]">
+        <i class="fa-solid fa-user"></i>
+        About Me
+      </span>
+
+      <h2 class="mt-6 text-4xl font-bold text-white md:text-5xl">
+        Get to Know
+        <span class="bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef] bg-clip-text text-transparent">
+          Me
+        </span>
+      </h2>
+
+      <div class="mx-auto mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef]"></div>
+
     </div>
-    <div class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center">
-      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-[#CC5CD8] heading">About Me</h1>
-       <hr style="width: 200px; color: #CC5CD8; margin-bottom: 5px;">
-      <h1 class="title-font sm:text-4xl text-3xl mt-8 font-medium text-white">I,m Jaweria Jamil <br>
-        <!-- <br class="hidden lg:inline-block"> -->
-        <span class="about-text">Frontend Developer |</span>
-        <span class="about-text">Student at SMIT |</span>
-        <span class="about-text">UI builder</span>
-      </h1>
-      <p class="mt-2 leading-relaxed text-gray-300">Karachi Division, Sindh, Pakistan</p>
-      <p class="mt-2 leading-relaxed text-[#CC5CD8]"><a href="mailto:jaweriajamil357@gmail.com">📧Jaweriajamil357@gmail.com</p></a>
-      <p class="mt-2 leading-relaxed flex flex-wrap text-gray-400">Motivated Pre-Medical student with an interest in both science and technology. Currently learning web and app development with skills in HTML, CSS, and JavaScript. Passionate about creating user
-      friendly websites and eager to learn new skills and gain experience.</p>
-      <div class="flex justify-center">
-        <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg about-btn"><a href="#project">View Projects</a></button>
+
+
+    <!-- ABOUT CONTENT -->
+    <div class="flex flex-col items-center md:flex-row">
+
+      <!-- PROFILE IMAGE -->
+      <div class="mb-10 w-5/6 md:mb-0 md:w-1/2 lg:w-full lg:max-w-lg me">
+
+        <img
+          class="about-pic object-cover object-center"
+          alt="Jaweria Jamil"
+          src="./images/jav.png"
+        >
+
       </div>
+
+
+      <!-- ABOUT TEXT -->
+      <div class="flex flex-col items-center text-center md:w-1/2 md:items-start md:pl-16 md:text-left lg:flex-grow lg:pl-24">
+
+        <h1 class="title-font mb-4 text-3xl font-medium text-white sm:text-4xl">
+          I'm Jaweria Jamil <br>
+
+          <span class="about-text">MERN Stack Developer |</span>
+          <span class="about-text">Full-Stack Web Developer |</span>
+          <span class="about-text">UI Builder</span>
+        </h1>
+
+        <p class="mt-2 leading-relaxed text-gray-300">
+          Karachi Division, Sindh, Pakistan
+        </p>
+
+        <p class="mt-2 leading-relaxed text-[#CC5CD8]">
+          <a href="mailto:jaweriajamil357@gmail.com">
+            📧 Jaweriajamil357@gmail.com
+          </a>
+        </p>
+
+        <p class="mt-4 flex flex-wrap leading-relaxed text-gray-400">
+          I'm a passionate MERN Stack Developer focused on building modern,
+          responsive, and user-friendly web applications. I work with
+          MongoDB, Express.js, React.js, Node.js, and JavaScript to transform
+          ideas into functional digital solutions while continuously
+          exploring new technologies and enhancing my skills.
+        </p>
+
+        <!-- BUTTON -->
+        <div class="mt-6 flex justify-center">
+
+          <a
+            href="#project"
+            class="about-btn inline-flex rounded border-0 bg-purple-500 px-6 py-2 text-lg text-white transition-all duration-300 hover:bg-purple-600"
+          >
+            View Projects
+          </a>
+
+        </div>
+
+      </div>
+
     </div>
+
   </div>
+
 </section>
+
 <!-- about section -->
 
-<!-- skill section -->
-    <section class="text-gray-600 body-font reveal-left">
+
+<!-- Skills Section -->
+<section class="text-gray-600 body-font reveal-left">
   <div class="container px-5 py-24 mx-auto" id="skills">
-     <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
-      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">My Skills</h1>
-       <hr style="width: 180px; color: #CC5CD8; margin-top: 8px;">
-      <p class="lg:w-1/2 w-full leading-relaxed mt-4 text-gray-500">Technologies I use to craft modern web experiences.</p>
+
+    <!-- Section Heading -->
+    <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
+
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#CC5CD8]/30 bg-[#CC5CD8]/10 px-6 py-2 text-sm font-semibold text-[#CC5CD8]">
+        <i class="fa-solid fa-laptop-code"></i>
+        My Skills
+      </span>
+
+      <h2 class="mt-6 text-4xl font-bold text-white md:text-5xl">
+        Technologies I
+        <span class="bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef] bg-clip-text text-transparent">
+          Work With
+        </span>
+      </h2>
+
+      <p class="lg:w-1/2 w-full leading-relaxed mt-4 text-gray-400">
+        A collection of technologies and tools I use to build
+        modern, responsive, and full-stack web applications.
+      </p>
+
+      <div class="mx-auto mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef]"></div>
+
     </div>
-    <div class="flex flex-wrap -m-4">
-      <div class="p-4 md:w-1/2 w-full">
-        <div class="h-full bg-gray-900 p-8 rounded box">
-          <a class="inline-flex items-center">
-            <img alt="testimonial" src="./images/icons8-code-20.png" class="w-6 h-6 rounded-full bg-gray-200 flex-shrink-0 object-cover object-center">
-            
-            <span class="flex-grow flex flex-col pl-4">
-              <span class="title-font text-[17px] font-medium text-white">Web Technologies:</span>
-            </span>
-          </a>
-          
-<div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body mt-6">HTML</span>
-  <span class="text-sm font-medium text-gray-400 text-body mt-6">95%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html" style="width: 95%"></div>
-</div>
-<br>
 
-<div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">CSS</span>
-  <span class="text-sm font-medium text-gray-400 text-body">93%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full css" style="width: 93%"></div>
-</div>
-<br>
+    <!-- Skills Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-<div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">JavaScript</span>
-  <span class="text-sm font-medium text-gray-400 text-body">80%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full javascript" style="width: 80%"></div>
-</div>
- <br>
-<div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">ReactJS</span>
-  <span class="text-sm font-medium text-gray-400 text-body">60%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full react" style="width: 60%"></div>
-</div>
-         
+      <!-- Frontend Development -->
+      <div class="bg-gray-900/80 border border-gray-800 rounded-2xl p-7 box hover:border-[#CC5CD8]/50 transition duration-300">
+
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-[#CC5CD8]/10 text-[#CC5CD8] text-xl">
+            <i class="fa-solid fa-code"></i>
+          </div>
+
+          <div>
+            <h3 class="text-white text-lg font-semibold">
+              Frontend Development
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Building interactive user interfaces
+            </p>
+          </div>
         </div>
-      </div>
-      <div class="p-4 md:w-1/2 w-full">
-        <div class="h-full bg-gray-900 p-8 rounded box">
-          <a class="inline-flex items-center">
-            <img alt="testimonial" src="./images/icons8-tools-20.png" class="w-6 h-6 rounded-full bg-gray-200 flex-shrink-0 object-cover object-center">
-            <span class="flex-grow flex flex-col pl-4">
-              <span class="title-font font-medium text-[17px] text-white">Library, Frameworks & Tools:</span>
-            </span>
-          </a>
-         <div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body mt-6">Tailwindcss</span>
-  <span class="text-sm font-medium text-gray-400 text-body mt-6">90%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html tailwind" style="width: 90%"></div>
-</div>
-<br>
 
- <div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">Github/Git</span>
-  <span class="text-sm font-medium text-gray-400 text-body">80%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html git" style="width: 80%"></div>
-</div>
-<br>
-
- <div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">Firebase</span>
-  <span class="text-sm font-medium text-gray-400 text-body">70%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html canva" style="width: 70%"></div>
-</div>
-
-<br>
-<div class="flex justify-between mb-1">
-  <span class="text-sm font-medium text-white text-body">Gsap</span>
-  <span class="text-sm font-medium text-gray-400 text-body">70%</span>
-</div>
-<div class="w-full bg-gray-600 rounded-full h-3">
-  <div class="bg-[#CC5CD8] h-3 rounded-full html gsap" style="width: 70%"></div>
-</div>
-         
+        <div class="flex flex-wrap gap-3">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React.js</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">Responsive Design</span>
         </div>
+
       </div>
+
+
+      <!-- Backend Development -->
+      <div class="bg-gray-900/80 border border-gray-800 rounded-2xl p-7 box hover:border-[#CC5CD8]/50 transition duration-300">
+
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-[#CC5CD8]/10 text-[#CC5CD8] text-xl">
+            <i class="fa-solid fa-server"></i>
+          </div>
+
+          <div>
+            <h3 class="text-white text-lg font-semibold">
+              Backend Development
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Developing server-side applications and APIs
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express.js</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">Authentication</span>
+        </div>
+
+      </div>
+
+
+      <!-- Database & Cloud -->
+      <div class="bg-gray-900/80 border border-gray-800 rounded-2xl p-7 box hover:border-[#CC5CD8]/50 transition duration-300">
+
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-[#CC5CD8]/10 text-[#CC5CD8] text-xl">
+            <i class="fa-solid fa-database"></i>
+          </div>
+
+          <div>
+            <h3 class="text-white text-lg font-semibold">
+              Database & Cloud
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Managing application data and services
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">Mongoose</span>
+          <span class="skill-tag">Firebase</span>
+          <span class="skill-tag">Realtime Database</span>
+        </div>
+
+      </div>
+
+
+      <!-- Tools & Technologies -->
+      <div class="bg-gray-900/80 border border-gray-800 rounded-2xl p-7 box hover:border-[#CC5CD8]/50 transition duration-300">
+
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-[#CC5CD8]/10 text-[#CC5CD8] text-xl">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+
+          <div>
+            <h3 class="text-white text-lg font-semibold">
+              Tools & Technologies
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Tools I use in my development workflow
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">GSAP</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Vercel</span>
+        </div>
+
+      </div>
+
     </div>
   </div>
 </section>
-<!-- skill section -->
+<!-- Skills Section -->
 
-<!-- education section -->
-    <section class="text-gray-600 body-font reveal-right">
-  <div class="container px-5 py-24 mx-auto flex flex-wrap" id="education">
-    <div class="flex flex-wrap w-full mb-10 flex-col items-center text-center">
-      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-3 text-[#CC5CD8] heading">My Education</h1>
-       <hr style="width: 180px; color: #CC5CD8; margin-top: 8px;">
+
+<!-- Projects Section -->
+<section class="text-gray-600 body-font reveal-left">
+  <div class="container px-5 py-24 mx-auto" id="project">
+
+    <!-- Section Heading -->
+    <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
+
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#CC5CD8]/30 bg-[#CC5CD8]/10 px-6 py-2 text-sm font-semibold text-[#CC5CD8]">
+        <i class="fa-solid fa-code"></i>
+        My Projects
+      </span>
+
+      <h2 class="mt-6 text-4xl font-bold text-white md:text-5xl">
+        What I
+        <span class="bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef] bg-clip-text text-transparent">
+          Built
+        </span>
+      </h2>
+
+      <p class="lg:w-1/2 w-full leading-relaxed mt-5 text-gray-400">
+        Explore my projects through interactive previews and
+        real-world web development experiences.
+      </p>
+
+      <div class="mx-auto mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef]"></div>
     </div>
-    <div class="flex relative pt-10 pb-20 sm:items-center md:w-2/3 mx-auto">
-      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
-        <div class="h-full w-1 bg-[#CC5CD8] pointer-events-none"></div>
-      </div>
-      <div class="flex-shrink-0 w-6 h-6 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-[#CC5CD8] text-white relative z-10 title-font font-medium text-sm"></div>
-      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
-        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0 p-5 education-text">
-          <h2 class="font-medium title-font text-[#CC5CD8] mb-1 text-xl">🎓 Matriculation (Science)</h2>
-          <p class="leading-relaxed text-[#CC5CD8]">Completed in 2024</p>
-          <p class="leading-relaxed mt-2 text-gray-400">Completed secondary education with Science subjects. <br>
-           Participated in academic and technical activities.</p>
+
+
+    <!-- PROJECT GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+      <!-- 1. SAHULAT SERVICE BOOKING -->
+      <div class="project-card">
+
+        <div class="demo-preview service-demo">
+
+          <div class="service-header">
+            <div>
+              <strong><i class="fa-solid fa-house-chimney"></i> Sahulat</strong>
+              <small>Services at your doorstep</small>
+            </div>
+            <i class="fa-solid fa-user-circle"></i>
+          </div>
+
+          <div class="service-welcome">
+            <span>Find trusted professionals</span>
+            <small>What service do you need today?</small>
+          </div>
+
+          <div class="service-categories">
+            <div>
+              <i class="fa-solid fa-bolt"></i>
+              <span>Electrician</span>
+            </div>
+            <div>
+              <i class="fa-solid fa-wrench"></i>
+              <span>Plumber</span>
+            </div>
+            <div>
+              <i class="fa-solid fa-broom"></i>
+              <span>Cleaning</span>
+            </div>
+          </div>
+
+          <div class="service-booking">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Booking Request Sent</span>
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+
+          <div class="service-bubble">
+            <i class="fa-solid fa-user-check"></i>
+            Provider Approved
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-label">MERN Stack Application</span>
+          <h3>Sahulat – Service Booking Platform</h3>
+
+          <p>
+            A home services platform where providers register for approval and customers can easily book trusted professionals.
+          </p>
+
+          <div class="project-footer">
+            <a href="https://hackathon-frontend-pi-amber.vercel.app/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://github.com/Jaweria-sheikh/hackathon-frontend.git"
+               target="_blank" rel="noopener noreferrer" class="project-link github-link">
+              GitHub Repo <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="flex relative pb-20 sm:items-center md:w-2/3 mx-auto">
-      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
-        <div class="h-full w-1 bg-[#CC5CD8] pointer-events-none"></div>
-      </div>
-      <div class="flex-shrink-0 w-6 h-6 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-[#CC5CD8] text-white relative z-10 title-font font-medium text-sm"></div>
-      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
-        <div class="flex-grow sm:pl-6 mt-6 p-5 sm:mt-0 education-text">
-          <h2 class="font-medium title-font text-[#CC5CD8] mb-1 text-xl">🎓 Intermediate (Pre-Medical)</h2>
-           <p class="leading-relaxed text-[#CC5CD8]">2024 – 2026</p>
-          <p class="leading-relaxed mt-2 text-gray-400">Focused on Biology, Physics, and Chemistry. <br>
-          Developing strong analytical and problem-solving skills.</p>
+
+
+      <!-- 2. JEWELLERY E-COMMERCE -->
+      <div class="project-card">
+
+        <div class="demo-preview jewellery-demo">
+
+          <div class="jewellery-header">
+            <strong>AURELIA</strong>
+            <div>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <i class="fa-regular fa-heart"></i>
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+          </div>
+
+          <div class="jewellery-title">
+            <small>TIMELESS COLLECTION</small>
+            <span>Jewellery That<br/>Tells Your Story</span>
+            <div class="jewellery-line"></div>
+          </div>
+
+          <div class="jewellery-products">
+
+            <div class="jewel-item jewel-one">
+              <div class="jewel-art">
+                <i class="fa-solid fa-ring"></i>
+              </div>
+              <span>Elegant Rings</span>
+            </div>
+
+            <div class="jewel-item jewel-two">
+              <div class="jewel-art">
+                <i class="fa-solid fa-gem"></i>
+              </div>
+              <span>Necklaces</span>
+            </div>
+
+            <div class="jewel-item jewel-three">
+              <div class="jewel-art">
+                <i class="fa-solid fa-ear-listen"></i>
+              </div>
+              <span>Earrings</span>
+            </div>
+
+          </div>
+
+          <div class="jewel-bubble">
+            <i class="fa-solid fa-bag-shopping"></i>
+            Explore Collection
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-label">MERN Stack E-commerce</span>
+          <h3>Jewellery E-commerce Website</h3>
+
+          <p>
+            A modern full-stack jewellery shopping platform featuring
+            elegant product displays and a smooth online shopping
+            experience.
+          </p>
+
+          <div class="project-footer">
+            <a href="https://mern-frontend-jet-omega.vercel.app/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://github.com/Jaweria-sheikh/mern-frontend.git"
+               target="_blank" rel="noopener noreferrer" class="project-link github-link">
+              GitHub Repo <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="flex relative pb-20 sm:items-center md:w-2/3 mx-auto">
-      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
-        <div class="h-full w-1 bg-[#CC5CD8] pointer-events-none"></div>
-      </div>
-      <div class="flex-shrink-0 w-6 h-6 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-[#CC5CD8] text-white relative z-10 title-font font-medium text-sm"></div>
-      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
-        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0 p-5 education-text">
-          <h2 class="font-medium title-font text-[#CC5CD8] mb-1 text-xl">💻 Modern Web & App Development</h2>
-          <p class="leading-relaxed text-[#CC5CD8]">Saylani Mass IT Training Program (SMIT). <br>2025 – Present</p>
-          <p class="leading-relaxed mt-2 text-gray-400">Currently Learning HTML, CSS, and JavaScript. <br>
-          Building responsive websites and modern web applications.</p>
+
+
+      <!-- 3. VELORA CHAT APPLICATION -->
+      <div class="project-card">
+
+        <div class="demo-preview chat-demo">
+
+          <div class="chat-topbar">
+            <div class="chat-brand">
+              <i class="fa-solid fa-comments"></i>
+              Velora
+            </div>
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+          </div>
+
+          <div class="chat-layout">
+
+            <div class="chat-sidebar">
+              <div class="chat-contact active-contact">
+                <span class="chat-avatar avatar-purple">A</span>
+                <div>
+                  <b>Alex</b>
+                  <small>Hey! How are you?</small>
+                </div>
+              </div>
+
+              <div class="chat-contact">
+                <span class="chat-avatar avatar-pink">S</span>
+                <div>
+                  <b>Sophia</b>
+                  <small>See you soon!</small>
+                </div>
+              </div>
+
+              <div class="chat-contact">
+                <span class="chat-avatar avatar-blue">J</span>
+                <div>
+                  <b>James</b>
+                  <small>Sent a photo</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-conversation">
+              <div class="chat-user">
+                <span class="chat-avatar avatar-purple">A</span>
+                <div>
+                  <b>Alex</b>
+                  <small>Online</small>
+                </div>
+              </div>
+
+              <div class="message received-message">
+                Hey! How are you?
+              </div>
+
+              <div class="message sent-message">
+                I'm doing great!
+              </div>
+
+              <div class="message received-message message-animated">
+                That's awesome!
+              </div>
+
+              <div class="typing-indicator">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="chat-input">
+            <i class="fa-solid fa-paperclip"></i>
+            <span>Type a message...</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-label">Real-time Chat Application</span>
+          <h3>Velora – Real time Chat Application</h3>
+
+          <p>
+            A feature-rich chat application with real-time messaging,
+            media sharing, group chats, user profiles, and interactive
+            communication features.
+          </p>
+
+          <div class="project-footer">
+            <a href="https://chat-application-roan-beta.vercel.app/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://github.com/Jaweria-sheikh/Chat-App.git"
+               target="_blank" rel="noopener noreferrer" class="project-link github-link">
+              GitHub Repo <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
         </div>
       </div>
+
+
+      <!-- 4. RESUME BUILDER -->
+      <div class="project-card">
+
+        <div class="demo-preview resume-demo">
+
+          <div class="demo-browser">
+            <span></span><span></span><span></span>
+            <small>Dynamic CV Builder</small>
+          </div>
+
+          <div class="resume-paper">
+            <div class="resume-top">
+              <div class="resume-avatar"></div>
+              <div class="resume-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="resume-heading">Professional Summary</div>
+            <div class="resume-line long"></div>
+            <div class="resume-line medium"></div>
+
+            <div class="resume-heading">Work Experience</div>
+            <div class="resume-line long"></div>
+            <div class="resume-line short"></div>
+
+            <div class="resume-heading">Education</div>
+            <div class="resume-line medium"></div>
+          </div>
+
+          <div class="demo-floating resume-float">
+            <i class="fa-solid fa-file-pdf"></i>
+            Resume Ready
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-label">Web Application</span>
+          <h3>Dynamic CV / Resume Builder</h3>
+          <p>
+            Create, customize, preview, and download professional
+            resumes with ease.
+          </p>
+
+          <div class="project-footer">
+            <a href="https://dynamiccv-resume-builder.netlify.app/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://github.com/Jaweria-sheikh/DynamicCV-Resume-Builder.git"
+               target="_blank" rel="noopener noreferrer" class="project-link github-link">
+              GitHub Repo <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 5. FILE SHARING -->
+      <div class="project-card">
+
+        <div class="demo-preview sharing-demo">
+
+          <div class="sharing-window">
+            <div class="sharing-icon">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+            </div>
+
+            <h4>Share your files</h4>
+            <p>Upload and share instantly</p>
+
+            <div class="upload-track">
+              <div class="upload-progress"></div>
+            </div>
+
+            <div class="upload-status">
+              <i class="fa-solid fa-circle-check"></i>
+              File uploaded successfully
+            </div>
+
+            <div class="sharing-file">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>My Document.pdf</span>
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+
+          <div class="share-pulse"></div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-label">Sharing Application</span>
+          <h3>File & Text Sharing App</h3>
+          <p>
+            A responsive application designed for quick and convenient
+            file and text sharing.
+          </p>
+
+          <div class="project-footer">
+            <a href="https://airrshare.netlify.app/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://github.com/Jaweria-sheikh/AirShare.git"
+               target="_blank" rel="noopener noreferrer" class="project-link github-link">
+              GitHub Repo <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 6. SHOPEASE -->
+      <div class="project-card">
+
+        <div class="demo-preview shop-demo">
+
+          <div class="shop-navbar">
+            <strong>ShopEase</strong>
+            <div>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+          </div>
+
+          <div class="shop-title">
+            <span>Discover Products</span>
+            <small>Find your favourites</small>
+          </div>
+
+          <div class="shop-products">
+
+            <div class="shop-product product-one">
+              <div class="product-visual">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+              <span>Fashion</span>
+              <b>$49.00</b>
+            </div>
+
+            <div class="shop-product product-two">
+              <div class="product-visual">
+                <i class="fa-solid fa-headphones"></i>
+              </div>
+              <span>Accessories</span>
+              <b>$29.00</b>
+            </div>
+
+            <div class="shop-product product-three">
+              <div class="product-visual">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <span>Watches</span>
+              <b>$59.00</b>
+            </div>
+
+          </div>
+
+          <div class="shop-notification">
+            <i class="fa-solid fa-check-circle"></i>
+            Added to cart
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-label">E-commerce Website</span>
+          <h3>ShopEase Online Store</h3>
+          <p>
+            A modern and responsive e-commerce website designed for
+            a smooth online shopping experience.
+          </p>
+
+          <div class="project-footer">
+            <a href="https://shopp-easee.netlify.app/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://github.com/Jaweria-sheikh/e-commerce-website.git"
+               target="_blank" rel="noopener noreferrer" class="project-link github-link">
+              GitHub Repo <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
+<!-- Projects Section -->
+
+
 <!-- education section -->
- 
- <!-- project section -->
   
-   <section class="text-gray-600 body-font reveal-left">
-  <div class="container px-5 py-24 -mt-8 mx-auto" id="project">
-       <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
-      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">My projects</h1>
-      <hr style="width: 190px; color: #CC5CD8; margin-top: 8px;">
-      <p class="lg:w-1/2 w-full leading-relaxed mt-4 text-gray-500">Converted innovative ideas into real-world projects.</p>
-      </div>
-    <div class="flex flex-wrap -m-4">
-      <div class="p-4 md:w-1/3">
-        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project1.PNG" alt="Resume-Builder">
-          <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Dynamic CV/Resume Builder</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">It allows users to create, customize, preview, and download professional resumes with ease.</p>
-            <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://dynamiccv-resume-builder.netlify.app/" target="_blank">View Projects</a></button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="p-4 md:w-1/3">
-        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project2.PNG" alt="File-sharing-applicatiom">
-          <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">File & text Sharing Application</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A simple and responsive file and text sharing application. designed for quick and easy sharing.</p>
-            <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://airrshare.netlify.app/" target="_blank">View Projects</a></button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="p-4 md:w-1/3">
-        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project 3.PNG" alt="E-commerce-Store">
-          <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">ShopEase Modern Online Store</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A modern and responsive e-commerce website designed for easy and seamless online shopping.</p>
-            <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://shopp-easee.netlify.app/" target="_blank">View Projects</a></button>
-            </div>
-          </div>
-        </div>
-      </div>
+
+<!-- EDUCATION SECTION -->
+<section class="text-gray-600 body-font reveal-right" id="education">
+
+  <div class="container px-5 py-24 mx-auto">
+
+    <!-- SECTION HEADING -->
+    <div class="w-full mb-20 flex flex-col items-center text-center">
+
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#CC5CD8]/30 bg-[#CC5CD8]/10 px-6 py-2 text-sm font-semibold text-[#CC5CD8]">
+        <i class="fa-solid fa-graduation-cap"></i>
+        Education
+      </span>
+
+      <h2 class="mt-6 text-4xl font-bold text-white md:text-5xl">
+        My Learning
+        <span class="bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef] bg-clip-text text-transparent">
+          Journey
+        </span>
+      </h2>
+
+      <div class="mx-auto mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef]"></div>
+
+      <p class="mt-6 max-w-2xl text-gray-400 leading-relaxed">
+        My educational background and continuous learning journey
+        that helped me build my foundation in technology and web development.
+      </p>
+
     </div>
-   <br><br><br>
-    <div class="flex flex-wrap -m-4">
-      <div class="p-4 md:w-1/3">
-        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project4.PNG" alt="icecream">
-          <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Image Gallery</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">A responsive image gallery with category filters, interactive previews, and a lightbox.</p>
-            <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://jaweria-sheikh.github.io/image-gallery/" target="_blank">View Projects</a></button>
+
+
+    <!-- TIMELINE -->
+    <div class="relative max-w-4xl mx-auto">
+
+      <!-- TIMELINE LINE -->
+      <div class="absolute left-[11px] sm:left-1/2 top-5 bottom-5 w-[2px] bg-gradient-to-b from-[#CC5CD8] via-purple-500 to-[#CC5CD8] sm:-translate-x-1/2"></div>
+
+
+      <!-- EDUCATION 1 -->
+      <div class="relative flex items-start sm:items-center mb-12">
+
+        <!-- TIMELINE DOT -->
+        <div class="absolute left-0 sm:left-1/2 top-8 sm:top-1/2 -translate-y-1/2 sm:-translate-x-1/2 z-10">
+          <div class="w-6 h-6 rounded-full bg-[#CC5CD8] border-4 border-[#100b14] shadow-[0_0_15px_rgba(204,92,216,0.7)]"></div>
+        </div>
+
+        <!-- CARD -->
+        <div class="ml-10 sm:ml-0 sm:w-[calc(50%-35px)] sm:mr-auto w-full">
+
+          <div class="education-card group relative p-6 rounded-2xl border border-[#CC5CD8]/20 bg-[#120d18] transition-all duration-500 hover:border-[#CC5CD8]/70 hover:-translate-y-2 hover:shadow-[0_10px_35px_rgba(204,92,216,0.15)]">
+
+            <div class="flex items-center justify-between gap-3 mb-5">
+
+              <span class="text-xs font-semibold tracking-wider text-[#CC5CD8] bg-[#CC5CD8]/10 border border-[#CC5CD8]/20 px-4 py-2 rounded-full">
+                EDUCATION 01
+              </span>
+
+              <i class="fa-solid fa-graduation-cap text-2xl text-[#CC5CD8] group-hover:scale-125 transition-transform duration-300"></i>
+
             </div>
+
+            <h3 class="text-xl font-bold text-white mb-3">
+              Matriculation (Science)
+            </h3>
+
+            <div class="flex items-center gap-2 text-sm text-[#e9a0ef] mb-4">
+              <i class="fa-regular fa-calendar"></i>
+              Completed in 2024
+            </div>
+
+            <p class="text-gray-400 text-sm leading-7">
+              Completed secondary education with Science subjects,
+              building a strong academic foundation.
+            </p>
+
           </div>
         </div>
       </div>
-      <div class="p-4 md:w-1/3">
-        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project5.PNG" alt="icecream">
-          <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">Animated Donut Website</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">An interactive donut website featuring smooth animations, and vibrant colors</p>
-            <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://donut-website-gsap.vercel.app/" target="_blank">View Projects</a></button>
+
+
+      <!-- EDUCATION 2 -->
+      <div class="relative flex items-start sm:items-center mb-12">
+
+        <!-- TIMELINE DOT -->
+        <div class="absolute left-0 sm:left-1/2 top-8 sm:top-1/2 -translate-y-1/2 sm:-translate-x-1/2 z-10">
+          <div class="w-6 h-6 rounded-full bg-[#CC5CD8] border-4 border-[#100b14] shadow-[0_0_15px_rgba(204,92,216,0.7)]"></div>
+        </div>
+
+        <!-- CARD -->
+        <div class="ml-10 sm:ml-0 sm:w-[calc(50%-35px)] sm:ml-auto w-full">
+
+          <div class="education-card group relative p-6 rounded-2xl border border-[#CC5CD8]/20 bg-[#120d18] transition-all duration-500 hover:border-[#CC5CD8]/70 hover:-translate-y-2 hover:shadow-[0_10px_35px_rgba(204,92,216,0.15)]">
+
+            <div class="flex items-center justify-between gap-3 mb-5">
+
+              <span class="text-xs font-semibold tracking-wider text-[#CC5CD8] bg-[#CC5CD8]/10 border border-[#CC5CD8]/20 px-4 py-2 rounded-full">
+                EDUCATION 02
+              </span>
+
+              <i class="fa-solid fa-book-open text-2xl text-[#CC5CD8] group-hover:scale-125 transition-transform duration-300"></i>
+
             </div>
+
+            <h3 class="text-xl font-bold text-white mb-3">
+              Intermediate (Pre-Medical)
+            </h3>
+
+            <div class="flex items-center gap-2 text-sm text-[#e9a0ef] mb-4">
+              <i class="fa-regular fa-calendar"></i>
+              2024 – 2026
+            </div>
+
+            <p class="text-gray-400 text-sm leading-7">
+              Studied Biology, Physics, and Chemistry while
+              developing analytical and problem-solving skills.
+            </p>
+
           </div>
         </div>
       </div>
-      <div class="p-4 md:w-1/3">
-        <div class="h-full border-2 border-[#CC5CD8] border-opacity-60 rounded-lg overflow-hidden pro-box">
-          <img class="lg:h-48 md:h-36 w-full object-cover object-center pro-pic" src="./images/project6.PNG" alt="icecream">
-          <div class="p-6">
-            <h2 class="tracking-widest text-[17px] title-font font-bold text-white mb-1">stopwatch</h2>
-            <p class="leading-relaxed text-gray-400 mb-3 pro-para">An interactive stopwatch App for accurate time tracking with simple and smooth controls.</p>
-            <div class="flex items-center flex-wrap ">
-               <button class="inline-flex text-white bg-purple-500 border-0 py-2 px-6 focus:outline-none hover:bg-purple-600 rounded text-lg project-btn"><a href="https://stop-watch-react-js-eight.vercel.app/" target="_blank">View Projects</a></button>
+
+
+      <!-- EDUCATION 3 -->
+      <div class="relative flex items-start sm:items-center">
+
+        <!-- TIMELINE DOT -->
+        <div class="absolute left-0 sm:left-1/2 top-8 sm:top-1/2 -translate-y-1/2 sm:-translate-x-1/2 z-10">
+          <div class="w-6 h-6 rounded-full bg-[#CC5CD8] border-4 border-[#100b14] shadow-[0_0_18px_rgba(204,92,216,0.8)]"></div>
+        </div>
+
+        <!-- CARD -->
+        <div class="ml-10 sm:ml-0 sm:w-[calc(50%-35px)] sm:mr-auto w-full">
+
+          <div class="education-card group relative p-6 rounded-2xl border border-[#CC5CD8]/40 bg-gradient-to-br from-[#1c1022] to-[#120d18] transition-all duration-500 hover:border-[#CC5CD8] hover:-translate-y-2 hover:shadow-[0_10px_40px_rgba(204,92,216,0.2)]">
+
+            <div class="flex items-center justify-between gap-3 mb-5">
+
+              <span class="text-xs font-semibold tracking-wider text-[#CC5CD8] bg-[#CC5CD8]/10 border border-[#CC5CD8]/30 px-4 py-2 rounded-full">
+                TECHNICAL EDUCATION
+              </span>
+
+              <i class="fa-solid fa-code text-2xl text-[#CC5CD8] group-hover:scale-125 transition-transform duration-300"></i>
+
             </div>
+
+            <h3 class="text-xl font-bold text-white mb-3">
+              Modern Web & App Development
+            </h3>
+
+            <p class="text-sm text-gray-300 mb-3">
+              Saylani Mass IT Training Program (SMIT)
+            </p>
+
+            <div class="flex items-center gap-2 text-sm text-[#e9a0ef] mb-4">
+              <i class="fa-regular fa-calendar"></i>
+              September 2025 – December 2026
+            </div>
+
+            <p class="text-gray-400 text-sm leading-7">
+              Learning modern web development technologies,
+              including HTML, CSS, JavaScript, React.js, Node.js,
+              Express.js, and MongoDB.
+              <br><br>
+              Building responsive websites and full-stack
+              web applications through practical projects.
+            </p>
+
           </div>
         </div>
       </div>
+
     </div>
+
   </div>
 </section>
 
- <!-- project section -->
+
+<!-- services section -->
+
+<!-- SERVICES SECTION -->
+
+<section id="services" class="relative overflow-hidden text-gray-400 body-font reveal-left">
+
+  <div class="container relative z-10 mx-auto px-5 py-24">
+
+    <!-- Section Heading -->
+    <div class="mb-16 text-center">
+
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#CC5CD8]/30 bg-[#CC5CD8]/10 px-6 py-2 text-sm font-semibold text-[#CC5CD8]">
+        <i class="fa-solid fa-sparkles"></i>
+        Services
+      </span>
+
+      <h2 class="mt-6 text-4xl font-bold text-white md:text-5xl">
+        What I
+        <span class="bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef] bg-clip-text text-transparent">
+          Offer
+        </span>
+      </h2>
+
+      <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-gray-400 md:text-lg">
+        I provide modern web development services to help you build
+        fast, responsive, and scalable web applications.
+      </p>
+
+      <div class="mx-auto mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef]"></div>
+
+    </div>
+
+
+    <!-- Services Grid -->
+    <div class="grid grid-cols-1 gap-7 md:grid-cols-2">
+
+
+      <!-- SERVICE 1: FULL STACK DEVELOPMENT -->
+      <div class="group flex flex-col items-center gap-6 rounded-2xl border border-[#CC5CD8]/30 bg-[#101827]/80 p-8 transition-all duration-500 hover:-translate-y-2 hover:border-[#CC5CD8] hover:shadow-[0_0_30px_rgba(204,92,216,0.2)] sm:flex-row">
+
+        <!-- Icon -->
+        <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-[#CC5CD8]/40 bg-[#CC5CD8]/10 text-4xl text-[#CC5CD8] transition-all duration-500 group-hover:scale-110 group-hover:bg-[#CC5CD8] group-hover:text-white group-hover:shadow-[0_0_25px_rgba(204,92,216,0.4)]">
+          <i class="fa-solid fa-code"></i>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 text-center sm:text-left">
+          <h3 class="mb-3 text-xl font-bold text-white md:text-2xl">
+            Full Stack Web Development
+          </h3>
+
+          <p class="leading-relaxed text-gray-400">
+            Building dynamic, scalable, and functional web applications using the MERN stack.
+          </p>
+        </div>
+
+      </div>
+
+
+      <!-- SERVICE 2: RESPONSIVE WEB DESIGN -->
+      <div class="group flex flex-col items-center gap-6 rounded-2xl border border-[#CC5CD8]/30 bg-[#101827]/80 p-8 transition-all duration-500 hover:-translate-y-2 hover:border-[#CC5CD8] hover:shadow-[0_0_30px_rgba(204,92,216,0.2)] sm:flex-row">
+
+        <!-- Icon -->
+        <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-[#CC5CD8]/40 bg-[#CC5CD8]/10 text-4xl text-[#CC5CD8] transition-all duration-500 group-hover:scale-110 group-hover:bg-[#CC5CD8] group-hover:text-white group-hover:shadow-[0_0_25px_rgba(204,92,216,0.4)]">
+          <i class="fa-solid fa-laptop-code"></i>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 text-center sm:text-left">
+          <h3 class="mb-3 text-xl font-bold text-white md:text-2xl">
+            Responsive Web Design
+          </h3>
+
+          <p class="leading-relaxed text-gray-400">
+            Creating modern and responsive websites that provide seamless experiences across all devices.
+          </p>
+        </div>
+
+      </div>
+
+
+      <!-- SERVICE 3: FRONTEND DEVELOPMENT -->
+      <div class="group flex flex-col items-center gap-6 rounded-2xl border border-[#CC5CD8]/30 bg-[#101827]/80 p-8 transition-all duration-500 hover:-translate-y-2 hover:border-[#CC5CD8] hover:shadow-[0_0_30px_rgba(204,92,216,0.2)] sm:flex-row">
+
+        <!-- Icon -->
+        <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-[#CC5CD8]/40 bg-[#CC5CD8]/10 text-4xl text-[#CC5CD8] transition-all duration-500 group-hover:scale-110 group-hover:bg-[#CC5CD8] group-hover:text-white group-hover:shadow-[0_0_25px_rgba(204,92,216,0.4)]">
+          <i class="fa-brands fa-react"></i>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 text-center sm:text-left">
+          <h3 class="mb-3 text-xl font-bold text-white md:text-2xl">
+            Frontend Development
+          </h3>
+
+          <p class="leading-relaxed text-gray-400">
+            Developing interactive, visually appealing user interfaces using React.js and modern frontend technologies.
+          </p>
+        </div>
+
+      </div>
+
+
+      <!-- SERVICE 4: BACKEND DEVELOPMENT -->
+      <div class="group flex flex-col items-center gap-6 rounded-2xl border border-[#CC5CD8]/30 bg-[#101827]/80 p-8 transition-all duration-500 hover:-translate-y-2 hover:border-[#CC5CD8] hover:shadow-[0_0_30px_rgba(204,92,216,0.2)] sm:flex-row">
+
+        <!-- Icon -->
+        <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-[#CC5CD8]/40 bg-[#CC5CD8]/10 text-4xl text-[#CC5CD8] transition-all duration-500 group-hover:scale-110 group-hover:bg-[#CC5CD8] group-hover:text-white group-hover:shadow-[0_0_25px_rgba(204,92,216,0.4)]">
+          <i class="fa-solid fa-database"></i>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 text-center sm:text-left">
+          <h3 class="mb-3 text-xl font-bold text-white md:text-2xl">
+            Backend Development
+          </h3>
+
+          <p class="leading-relaxed text-gray-400">
+            Building REST APIs, server-side functionality, and database integrations using Node.js, Express.js, and MongoDB.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- services section -->
+ 
+
+
+
+
 
  <!-- contact section -->
      <section class="text-gray-600 body-font reveal-right">
   <div class="container px-5 py-24 mx-auto flex flex-wrap items-center" id="contact">
      <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
-      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-[#CC5CD8] heading">Get in Touch</h1>
-      <hr style="width: 190px; color: #CC5CD8; margin-top: 8px;">
-      </div>
+
+  <span class="inline-flex items-center gap-2 rounded-full border border-[#CC5CD8]/30 bg-[#CC5CD8]/10 px-6 py-2 text-sm font-semibold text-[#CC5CD8]">
+    <i class="fa-solid fa-envelope"></i>
+    Contact
+  </span>
+
+  <h2 class="mt-6 text-4xl font-bold text-white md:text-5xl">
+    Let's
+    <span class="bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef] bg-clip-text text-transparent">
+      Connect
+    </span>
+  </h2>
+
+  <p class="mt-4 text-gray-400 text-base max-w-xl">
+    Have a question or a project in mind? I'd love to hear from you.
+  </p>
+
+  <div class="mx-auto mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-[#CC5CD8] to-[#e9a0ef]"></div>
+
+</div>
     <div class="lg:w-3/5 md:w-1/2 md:pr-16 lg:pr-0 pr-0 connect">
       <p class="leading-relaxed -mt-8 text-gray-400">Whether you have a question, or a project idea feel free
          to drop a message!</p>
@@ -547,7 +1338,7 @@
       <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
         <img src="./images/logo.png" class="h-12 portfolio-logo" alt="">
       </a>
-      <p class="mt-2 text-sm text-[#CC5CD8]">Frontend Developer |</p> <br>
+      <p class="mt-2 text-sm text-[#CC5CD8]">Mern Stack Developer |</p> <br>
       <p class="text-gray-400">Building Fast and Responsive Web applications</p>
     </div>
  
@@ -564,14 +1355,17 @@
           <li>
             <a href="#skills" class="text-gray-400 links">Skills</a>
           </li>
+           <li>
+            <a href="#project" class="text-gray-400 links">Projects</a>
+          </li>
           <li>
             <a href="#education" class="text-gray-400 links">Education</a>
           </li>
-          <li>
-            <a href="#project" class="text-gray-400 links">Projects</a>
+           <li>
+            <a href="#services" class="text-gray-400 links">Services</a>
           </li>
            <li>
-            <a href="#contact" class="text-gray-400 links">contact Me</a>
+            <a href="#contact" class="text-gray-400 links">Contact Me</a>
           </li>
         </nav>
       </div>
